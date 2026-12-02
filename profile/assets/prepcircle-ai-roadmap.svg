@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">PrepCircle planned AI preparation capabilities</title>
+  <desc id="desc">Two planned capabilities: an AI Interview Preparation Kit Generator and a RAG-based Technical Question Bank. Both are roadmap concepts, not implemented features.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091827"/>
+      <stop offset="1" stop-color="#17264A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset=".55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="leftGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#164E63"/>
+      <stop offset="1" stop-color="#10263D"/>
+    </linearGradient>
+    <linearGradient id="rightGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29376D"/>
+      <stop offset="1" stop-color="#142846"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="500" rx="28" fill="url(#bg)"/>
+  <path d="M0 420C180 370 330 465 520 414S880 365 1200 425" fill="none" stroke="#38BDF8" stroke-opacity=".12" stroke-width="2"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="64" y="62" fill="#5EEAD4" font-size="14" font-weight="700" letter-spacing="3">PREPCIRCLE · PRODUCT ROADMAP</text>
+    <text x="64" y="108" fill="#F8FAFC" font-size="31" font-weight="750">AI-assisted interview preparation</text>
+    <text x="64" y="137" fill="#A9BED2" font-size="16">Two planned capabilities to help developers prepare with more focus and context.</text>
+
+    <rect x="64" y="174" width="520" height="218" rx="20" fill="url(#leftGlow)" stroke="#2B7182" stroke-width="1.5"/>
+    <rect x="616" y="174" width="520" height="218" rx="20" fill="url(#rightGlow)" stroke="#5968A8" stroke-width="1.5"/>
+
+    <circle cx="132" cy="250" r="42" fill="#0B2238" stroke="#5EEAD4" stroke-opacity=".7" stroke-width="1.5"/>
+    <g transform="translate(111 221)" fill="none" stroke="#99F6E4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="1" width="39" height="54" rx="5"/>
+      <path d="M10 16h20M10 27h20M10 38h13"/>
+      <path d="m29 4 4 4 8-9" stroke="#38BDF8"/>
+    </g>
+    <text x="196" y="222" fill="#99F6E4" font-size="12" font-weight="700" letter-spacing="1.8">01 · PERSONALIZED PREPARATION</text>
+    <text x="196" y="258" fill="#F8FAFC" font-size="23" font-weight="700">AI Interview Preparation</text>
+    <text x="196" y="286" fill="#F8FAFC" font-size="23" font-weight="700">Kit Generator</text>
+    <text x="196" y="326" fill="#C4D5E5" font-size="15">Tailored kits based on role, experience,</text>
+    <text x="196" y="349" fill="#C4D5E5" font-size="15">technology stack and interview goals.</text>
+
+    <circle cx="684" cy="250" r="42" fill="#111F3B" stroke="#A5B4FC" stroke-opacity=".75" stroke-width="1.5"/>
+    <g transform="translate(657 224)" fill="none" stroke="#C7D2FE" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="25" cy="8" rx="22" ry="8"/>
+      <path d="M3 8v32c0 5 10 9 22 9s22-4 22-9V8M3 24c0 5 10 9 22 9s22-4 22-9"/>
+      <path d="m34 34 8 8 13-17" stroke="#5EEAD4"/>
+    </g>
+    <text x="748" y="222" fill="#C7D2FE" font-size="12" font-weight="700" letter-spacing="1.8">02 · GROUNDED KNOWLEDGE</text>
+    <text x="748" y="258" fill="#F8FAFC" font-size="23" font-weight="700">RAG-based Technical</text>
+    <text x="748" y="286" fill="#F8FAFC" font-size="23" font-weight="700">Question Bank</text>
+    <text x="748" y="326" fill="#C4D5E5" font-size="15">Retrieve relevant material from a curated</text>
+    <text x="748" y="349" fill="#C4D5E5" font-size="15">technical knowledge base for preparation.</text>
+
+    <rect x="64" y="423" width="260" height="30" rx="15" fill="#1D3555" stroke="#5279A2"/>
+    <circle cx="82" cy="438" r="4" fill="#FBBF24"/>
+    <text x="96" y="443" fill="#DCEBFA" font-size="11" font-weight="700" letter-spacing="1.3">PLANNED · NOT IMPLEMENTED</text>
+    <text x="1136" y="443" text-anchor="end" fill="#A9BED2" font-size="13">AI supports peer practice — it does not replace it.</text>
+  </g>
+</svg>
