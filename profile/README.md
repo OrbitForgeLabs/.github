@@ -43,12 +43,18 @@ Find practice partners, arrange reciprocal interview sessions, switch between in
 
 ### Planned AI-assisted preparation
 
-PrepCircle's roadmap includes AI features designed to help developers prepare more effectively before practising with a peer:
+PrepCircle's roadmap extends the peer-practice experience with two AI-assisted preparation capabilities:
 
-- **AI Interview Preparation Kit Generator** — create a tailored preparation kit based on a developer's target role, experience, technology stack, and interview goals.
-- **RAG-based Technical Question Bank** — retrieve relevant information from a curated technical knowledge base to support grounded question selection and preparation.
+<div align="center">
 
-These AI capabilities are planned and are not yet implemented. They are intended to complement the human practice and feedback at the heart of PrepCircle—not replace peer interviews.
+<img src="assets/prepcircle-ai-roadmap.svg" alt="PrepCircle AI roadmap: a planned AI Interview Preparation Kit Generator and a planned RAG-based Technical Question Bank. Neither capability is implemented yet." width="100%" />
+
+</div>
+
+- **AI Interview Preparation Kit Generator** — builds a role-focused preparation kit from a developer's experience, technology stack and interview goals.
+- **RAG-based Technical Question Bank** — retrieves relevant material from a curated technical knowledge base to support grounded preparation.
+
+<sub>Both capabilities are planned, not yet implemented. AI is intended to support preparation before peer sessions—not replace the human practice and feedback at the heart of PrepCircle.</sub>
 
 PrepCircle is being developed incrementally. This organization profile shares the product direction and engineering status without publishing the private implementation.
 
