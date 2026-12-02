@@ -32,7 +32,7 @@ We favor practical solutions, reliable foundations and steady progress over unne
 
 <h3>PrepCircle</h3>
 
-**Peer-to-peer interview practice for developers.**
+**Peer-to-peer interview practice with AI-assisted preparation for developers.**
 
 Find practice partners, arrange reciprocal interview sessions, switch between interviewer and candidate roles, and exchange structured feedback.
 
@@ -40,6 +40,21 @@ Find practice partners, arrange reciprocal interview sessions, switch between in
 <img src="https://img.shields.io/badge/SOURCE-NOT_PUBLIC-64748B?style=for-the-badge" alt="Source not public" />
 
 </div>
+
+### Planned AI-assisted preparation
+
+PrepCircle's roadmap extends the peer-practice experience with two AI-assisted preparation capabilities:
+
+<div align="center">
+
+<img src="assets/prepcircle-ai-roadmap.svg" alt="PrepCircle AI roadmap: a planned AI Interview Preparation Kit Generator and a planned RAG-based Technical Question Bank. Neither capability is implemented yet." width="100%" />
+
+</div>
+
+- **AI Interview Preparation Kit Generator** — builds a role-focused preparation kit from a developer's experience, technology stack and interview goals.
+- **RAG-based Technical Question Bank** — retrieves relevant material from a curated technical knowledge base to support grounded preparation.
+
+<sub>Both capabilities are planned, not yet implemented. AI is intended to support preparation before peer sessions—not replace the human practice and feedback at the heart of PrepCircle.</sub>
 
 PrepCircle is being developed incrementally. This organization profile shares the product direction and engineering status without publishing the private implementation.
 
